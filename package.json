@@ -1,0 +1,17 @@
+{
+  "name": "gta-rp-economy-bot",
+  "version": "1.0.0",
+  "description": "GTA V Roleplay Economy Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js",
+    "db:init": "node database/init.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3"
+  }
+}
